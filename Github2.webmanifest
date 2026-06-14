@@ -1,0 +1,14 @@
+{
+  "name": "Kartei",
+  "short_name": "Kartei",
+  "description": "Persönliches Register für Notizen und Aufgaben",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EDECE6",
+  "theme_color": "#20262E",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
